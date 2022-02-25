@@ -1,4 +1,4 @@
-# How to use PHP templates
+[日本語](https://translate.google.com/translate?sl=en&tl=ja&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-PHP-templates)
 
 ## Select CSS preprocessor
 - PostCSS(Tailwind)
