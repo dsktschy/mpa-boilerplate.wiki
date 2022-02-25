@@ -2,9 +2,9 @@
 
 ## Select CSS preprocessor
 - PostCSS(Tailwind)
-  - Use main branch
+  - Use [main branch](/dsktschy/mpa-boilerplate)
 - SCSS
-  - Use scss branch
+  - Use [scss branch](/dsktschy/mpa-boilerplate/tree/scss)
 
 ## Copy this repository
 - If using GitHub
