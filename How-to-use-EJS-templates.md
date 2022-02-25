@@ -1,4 +1,4 @@
-# How to use EJS templates
+[日本語](https://translate.google.com/translate?sl=ja&tl=en&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-EJS-templates)
 
 ## Select CSS preprocessor
 - PostCSS(Tailwind)
@@ -55,5 +55,5 @@ npm run build
 
 ## Include partial templates
 - Consider using [Next](https://nextjs.org/) or [Nuxt](https://nuxtjs.org/)
-- Search and setup reliable webpack loader for EJS
+- Find and setup reliable webpack loader for EJS
   - HtmlWebpackPlugin is standard plugin to handle templates, but it does not provide inlucde feature
