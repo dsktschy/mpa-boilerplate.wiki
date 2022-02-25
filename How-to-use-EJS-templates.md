@@ -8,42 +8,52 @@
 
 ## Copy this repository
 - If using GitHub
-  - Click "Use this template" link to create new repository
-  - Click "Code" and clone new repository
+  - Click ["Use this template"](/dsktschy/mpa-boilerplate) to create new repository
+  - Click ["Code"](/dsktschy/mpa-boilerplate) and clone new repository
 - If using Other (GitLab, Bitbucket, CodeCommit, etc.)
-  - Click "Code" > "Download ZIP" link
+  - Click ["Code" > "Download ZIP"](/dsktschy/mpa-boilerplate)
   - Push it your Git repository
 
 ## Setup
-- Duplicate .env-sample
-- Rename new .env-sample to .env
-- Run following command
+- Move to project root
+```bash
+cd /path/to/mpa-boilerplate/
+```
+- Duplicate .env-sample, and rename it to .env
+- Install dependencies
 ```bash
 npm i
 ```
 
 ## Develop
-- Run following command
+- Move to project root
+```bash
+cd /path/to/mpa-boilerplate/
+```
+- Start development server
 ```bash
 npm run dev
 ```
-- Open [http://localhost:3000](http://localhost:3000)
+- Open [http://localhost:3000](http://localhost:3000) on browser
 - Edit src/ and public/
 
 ## Output production files
-- Run following command
+- Move to project root
+```bash
+cd /path/to/mpa-boilerplate/
+```
+- Output production files to dist/
 ```bash
 npm run build
 ```
-- Production files are output to dist/
 
 ## Increase pages
-- Create new page template in src/templates/
+- Create new page templates in src/templates/
 - Edit webpack.config.js
-  - Add new script entry and style entry to entry option
-  - Add new HtmlWebpackPlugin setting to plugins option
+  - Add new script entries and style entries to entry option
+  - Add new HtmlWebpackPlugin settings to plugins option
 
 ## Include partial templates
-- Consider using Next or Nuxt
-- Search reliable loader for EJS
+- Consider using [Next](https://nextjs.org/) or [Nuxt](https://nuxtjs.org/)
+- Search and setup reliable webpack loader for EJS
   - HtmlWebpackPlugin is standard plugin to handle templates, but it does not provide inlucde feature
