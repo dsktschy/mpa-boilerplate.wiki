@@ -1,4 +1,4 @@
-[日本語](https://translate.google.com/translate?sl=ja&tl=en&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-EJS-templates)
+[日本語](https://translate.google.com/translate?sl=en&tl=ja&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-EJS-templates)
 
 ## Select CSS preprocessor
 - PostCSS(Tailwind)
