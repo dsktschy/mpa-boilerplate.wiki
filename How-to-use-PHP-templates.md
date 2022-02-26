@@ -1,19 +1,19 @@
 [日本語](https://translate.google.com/translate?sl=en&tl=ja&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-PHP-templates)
 
-## Select CSS preprocessor
+## 1. Select CSS preprocessor
 - PostCSS(Tailwind)
   - Use [main branch](/dsktschy/mpa-boilerplate)
 - SCSS
   - Use [scss branch](/dsktschy/mpa-boilerplate/tree/scss)
 
-## Copy this repository
+## 2. Copy this repository
 - To host on GitHub
   - [Copy repository as template](/dsktschy/mpa-boilerplate/generate)
 - To host on other (GitLab, Bitbucket, CodeCommit, etc.)
   - [Download PostCSS(Tailwind) branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
   - [Download SCSS branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
 
-## Setup
+## 3. Setup
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
@@ -28,7 +28,7 @@
   npm i
   ```
 
-## Develop
+## 4. Develop
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
@@ -50,7 +50,7 @@
 - Open [http://localhost:3000](http://localhost:3000) on browser
 - Edit src/ and public/
 
-## Output production files
+## 5. Output production files
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
@@ -60,7 +60,27 @@
   npm run build
   ```
 
-## Increase pages
+## To increase pages
 - Create new page templates in public/
 - Edit webpack.config.js
   - Add new script entries and style entries to entry option
+    ```diff
+      entry: {
+        'assets/scripts/index': path.resolve(
+          __dirname,
+          `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/scripts/index.ts` // or .js
+        ),
+        'assets/styles/index': path.resolve(
+          __dirname,
+          `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/styles/index.css` // or .scss
+    +   ),
+    +   'assets/scripts/new-page': path.resolve(
+    +     __dirname,
+    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/scripts/new-page.ts` // or .js
+    +   ),
+    +   'assets/styles/new-page': path.resolve(
+    +     __dirname,
+    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/styles/new-page.css` // or .scss
+        )
+      },
+    ```
