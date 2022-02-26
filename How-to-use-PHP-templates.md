@@ -60,7 +60,7 @@
   npm run build
   ```
 
-## To increase pages
+## To add pages
 - Create new page templates in public/
 - Edit webpack.config.js
   - Add new script entries and style entries to entry option
