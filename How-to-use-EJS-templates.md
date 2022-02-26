@@ -7,45 +7,44 @@
   - Use [scss branch](/dsktschy/mpa-boilerplate/tree/scss)
 
 ## Copy this repository
-- If using GitHub
-  - Click ["Use this template"](/dsktschy/mpa-boilerplate) to create new repository
-  - Click ["Code"](/dsktschy/mpa-boilerplate) and clone new repository
-- If using Other (GitLab, Bitbucket, CodeCommit, etc.)
-  - Click ["Code" > "Download ZIP"](/dsktschy/mpa-boilerplate)
-  - Push it your Git repository
+- To host on GitHub
+  - [Copy repository as template](/dsktschy/mpa-boilerplate/generate)
+- To host on other (GitLab, Bitbucket, CodeCommit, etc.)
+  - [Download PostCSS(Tailwind) branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
+  - [Download SCSS branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
 
 ## Setup
 - Move to project root
-```bash
-cd /path/to/mpa-boilerplate/
-```
+  ```bash
+  cd /path/to/mpa-boilerplate/
+  ```
 - Duplicate .env-sample, and rename it to .env
 - Install dependencies
-```bash
-npm i
-```
+  ```bash
+  npm i
+  ```
 
 ## Develop
 - Move to project root
-```bash
-cd /path/to/mpa-boilerplate/
-```
+  ```bash
+  cd /path/to/mpa-boilerplate/
+  ```
 - Start development server
-```bash
-npm run dev
-```
+  ```bash
+  npm run dev
+  ```
 - Open [http://localhost:3000](http://localhost:3000) on browser
 - Edit src/ and public/
 
 ## Output production files
 - Move to project root
-```bash
-cd /path/to/mpa-boilerplate/
-```
+  ```bash
+  cd /path/to/mpa-boilerplate/
+  ```
 - Output production files to dist/
-```bash
-npm run build
-```
+  ```bash
+  npm run build
+  ```
 
 ## Increase pages
 - Create new page templates in src/templates/
@@ -56,4 +55,4 @@ npm run build
 ## Include partial templates
 - Consider using [Next](https://nextjs.org/) or [Nuxt](https://nuxtjs.org/)
 - Find and setup reliable webpack loader for EJS
-  - HtmlWebpackPlugin is standard plugin to handle templates, but it does not provide inlucde feature
+  - HtmlWebpackPlugin is standard, but it does not provide inlucde feature
