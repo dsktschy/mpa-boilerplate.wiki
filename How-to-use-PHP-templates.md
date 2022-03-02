@@ -14,10 +14,15 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   cd /path/to/mpa-boilerplate/
   ```
 - Duplicate .env-sample, rename it to .env, and edit it
-  ```diff
-  - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-  + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+  ```bash
+  cp .env-sample .env
+  vi .env
   ```
+  - Enable WEBPACK_BROWSER_SYNC_PROXY variable
+    ```diff
+    - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+    + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+    ```
 - Install dependencies
   ```bash
   npm i
@@ -29,21 +34,16 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   cd /path/to/mpa-boilerplate/
   ```
 - Start web server to run PHP
-  - [Built-in web server](https://www.php.net/manual/features.commandline.webserver.php)
+  - If using [Built-in web server](https://www.php.net/manual/features.commandline.webserver.php)
     ```bash
     php -S 127.0.0.1:8000 -t dist/
     ```
-  - [XAMPP](https://www.apachefriends.org/)
-  - [MAMP](https://www.mamp.info/)
-    - Set same port number to 8000
-    - Set document root to dist/
-    - Start
+  - If using Docker
 - Start development server
   ```bash
   npm run dev
   ```
-- Open [http://localhost:3000](http://localhost:3000) on browser
-- Edit src/ and public/
+- [Browser] Open [http://localhost:3000](http://localhost:3000)
 
 ## 4. Output production files
 - Move to project root
