@@ -4,9 +4,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
 
 ## 1. Select CSS preprocessor
 - PostCSS(Tailwind)
-  - [Download main branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
+  - [Download main branch](/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
 - SCSS
-  - [Download scss branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
+  - [Download scss branch](/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
 
 ## 2. Setup
 - Move to project root
