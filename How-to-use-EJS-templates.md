@@ -44,7 +44,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   npm run build
   ```
 
-## To add pages
+## To add templates
 - Create new files
   ```bash
   cp src/templates/index.ejs src/templates/new.ejs
@@ -90,9 +90,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     + new HtmlWebpackPlugin({
     +   template: path.resolve(
     +     __dirname,
-    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/templates/new-page.ejs`
+    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/templates/new.ejs`
     +   ),
-    +   filename: 'new-page.html',
+    +   filename: 'new.html',
     +   inject: false,
     +   templateParameters: {}
     + }),
