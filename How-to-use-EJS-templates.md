@@ -1,5 +1,7 @@
 [日本語](https://translate.google.com/translate?sl=en&tl=ja&u=https://github.com/dsktschy/mpa-boilerplate/wiki/How-to-use-EJS-templates)
 
+If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows/wsl/). Because commands in this article are for MacOS or Linux.
+
 ## 1. Select CSS preprocessor
 - PostCSS(Tailwind)
   - [Download main branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
