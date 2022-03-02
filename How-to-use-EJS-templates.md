@@ -14,6 +14,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   cd /path/to/mpa-boilerplate/
   ```
 - Duplicate .env-sample, and rename it to .env
+  ```bash
+  cp .env-sample .env
+  ```
 - Install dependencies
   ```bash
   npm i
@@ -28,8 +31,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   npm run dev
   ```
-- Open [http://localhost:3000](http://localhost:3000) on browser
-- Edit src/ and public/
+- [Browser] Open [http://localhost:3000](http://localhost:3000)
 
 ## 4. Output production files
 - Move to project root
