@@ -18,7 +18,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   touch docker-compose.yml
   vi docker-compose.yml
   ```
-  - Add content
+  - Copy, and paste following settings
     ```diff
     + version: "3.9"
     +
@@ -79,9 +79,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
 ## To add pages
 - Create new files
   ```bash
-  cp src/templates/index.ejs src/templates/new-page.ejs
-  cp src/assets/styles/index.css src/assets/styles/new-page.css
-  cp src/assets/scripts/index.ts src/assets/scripts/new-page.ts
+  cp public/index.php public/new.php
+  cp src/assets/styles/index.css src/assets/styles/new.css
+  cp src/assets/scripts/index.ts src/assets/scripts/new.ts
   ```
 - Edit webpack.config.js
   ```bash
@@ -98,13 +98,13 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
           __dirname,
           `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/styles/index.css` // or .scss
     +   ),
-    +   'assets/scripts/new-page': path.resolve(
+    +   'assets/scripts/new': path.resolve(
     +     __dirname,
-    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/scripts/new-page.ts` // or .js
+    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/scripts/new.ts` // or .js
     +   ),
-    +   'assets/styles/new-page': path.resolve(
+    +   'assets/styles/new': path.resolve(
     +     __dirname,
-    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/styles/new-page.css` // or .scss
+    +     `${process.env.WEBPACK_SRC_RELATIVE_PATH}/assets/styles/new.css` // or .scss
         )
       },
     ```
