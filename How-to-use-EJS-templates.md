@@ -2,18 +2,11 @@
 
 ## 1. Select CSS preprocessor
 - PostCSS(Tailwind)
-  - Use [main branch](/dsktschy/mpa-boilerplate)
-- SCSS
-  - Use [scss branch](/dsktschy/mpa-boilerplate/tree/scss)
-
-## 2. Copy this repository
-- To host on GitHub
-  - [Copy repository as template](/dsktschy/mpa-boilerplate/generate)
-- To host on other (GitLab, Bitbucket, CodeCommit, etc.)
   - [Download PostCSS(Tailwind) branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
+- SCSS
   - [Download SCSS branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
 
-## 3. Setup
+## 2. Setup
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
@@ -24,7 +17,7 @@
   npm i
   ```
 
-## 4. Develop
+## 3. Develop
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
@@ -36,7 +29,7 @@
 - Open [http://localhost:3000](http://localhost:3000) on browser
 - Edit src/ and public/
 
-## 5. Output production files
+## 4. Output production files
 - Move to project root
   ```bash
   cd /path/to/mpa-boilerplate/
