@@ -76,7 +76,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   npm run build
   ```
 
-## To add pages
+## To add templates
 - Create new files
   ```bash
   cp public/index.php public/new.php
