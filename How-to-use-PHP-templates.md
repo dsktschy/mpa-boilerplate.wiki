@@ -56,8 +56,16 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 
 ## To add pages
-- Create new page templates in public/
+- Create new files
+  ```bash
+  cp src/templates/index.ejs src/templates/new-page.ejs
+  cp src/assets/styles/index.css src/assets/styles/new-page.css
+  cp src/assets/scripts/index.ts src/assets/scripts/new-page.ts
+  ```
 - Edit webpack.config.js
+  ```bash
+  vi webpack.config.js
+  ```
   - Add new script entries and style entries to entry option
     ```diff
       entry: {
