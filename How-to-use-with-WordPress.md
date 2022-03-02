@@ -116,6 +116,10 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 
 ## To add templates
+- Move to project root
+  ```bash
+  cd /path/to/mpa-boilerplate/
+  ```
 - Create new files
   ```bash
   cp public/index.php public/page-new.php
@@ -163,6 +167,10 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     ```
 
 ## To manage wp-content/ in this boilerplate
+- Move to project root
+  ```bash
+  cd /path/to/mpa-boilerplate/
+  ```
 - Reproduce wp-content structure in public/
   ```bash
   mkdir languages plugins themes upgrade uploads
