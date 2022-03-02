@@ -2,9 +2,9 @@
 
 ## 1. Select CSS preprocessor
 - PostCSS(Tailwind)
-  - [Download PostCSS(Tailwind) branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
+  - [Download main branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/main.zip)
 - SCSS
-  - [Download SCSS branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
+  - [Download scss branch](https://github.com/dsktschy/mpa-boilerplate/archive/refs/heads/scss.zip)
 
 ## 2. Setup
 - Move to project root
