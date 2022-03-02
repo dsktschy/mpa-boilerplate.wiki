@@ -13,6 +13,23 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   cd /path/to/mpa-boilerplate/
   ```
+- If using Docker, create docker-compose.yml, and edit it
+  ```bash
+  touch docker-compose.yml
+  vi docker-compose.yml
+  ```
+  - Add content
+    ```diff
+    + version: "3.9"
+    +
+    + services:
+    +   app:
+    +     image: php:apache
+    +     ports:
+    +       - "8000:80"
+    +     volumes:
+    +       - ./dist:/var/www/html
+    ```
 - Duplicate .env-sample, rename it to .env, and edit it
   ```bash
   cp .env-sample .env
@@ -39,6 +56,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     php -S 127.0.0.1:8000 -t dist/
     ```
   - If using Docker
+    ```bash
+    docker-compose up
+    ```
 - Start development server
   ```bash
   npm run dev
