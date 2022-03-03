@@ -13,6 +13,35 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   cd /path/to/mpa-boilerplate/
   ```
+- Duplicate .env-sample, rename it to .env, and edit it
+  ```bash
+  cp .env-sample .env
+  vi .env
+  ```
+  - If using Local
+    ```diff
+    - WEBPACK_MANIFEST_PUBLIC_PATH=/
+    - # WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
+    + WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
+
+      ## Browsersync options
+      WEBPACK_BROWSER_SYNC_HOST=localhost
+      WEBPACK_BROWSER_SYNC_PORT=3000
+    - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+    + WEBPACK_BROWSER_SYNC_PROXY=https://site-name.dev
+    ```
+  - If using Docker
+    ```diff
+    - WEBPACK_MANIFEST_PUBLIC_PATH=/
+    - # WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
+    + WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
+
+      ## Browsersync options
+      WEBPACK_BROWSER_SYNC_HOST=localhost
+      WEBPACK_BROWSER_SYNC_PORT=3000
+    - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+    + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
+    ```
 - Install dependencies
   ```bash
   npm i
@@ -52,35 +81,6 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
             - wordpress_data:/var/www/html
         +   - ./dist:/var/www/html/wp-content/themes/mpa-boilerplate
         ```
-- Duplicate .env-sample, rename it to .env, and edit it
-  ```bash
-  cp .env-sample .env
-  vi .env
-  ```
-  - If using Local
-    ```diff
-    - WEBPACK_MANIFEST_PUBLIC_PATH=/
-    - # WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
-    + WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
-
-      ## Browsersync options
-      WEBPACK_BROWSER_SYNC_HOST=localhost
-      WEBPACK_BROWSER_SYNC_PORT=3000
-    - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    + WEBPACK_BROWSER_SYNC_PROXY=https://site-name.dev
-    ```
-  - If using Docker
-    ```diff
-    - WEBPACK_MANIFEST_PUBLIC_PATH=/
-    - # WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
-    + WEBPACK_MANIFEST_PUBLIC_PATH=/wp-content/themes/mpa-boilerplate/
-
-      ## Browsersync options
-      WEBPACK_BROWSER_SYNC_HOST=localhost
-      WEBPACK_BROWSER_SYNC_PORT=3000
-    - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    ```
 - _[Browser]_ Open http://127.0.0.1:8000/wp-admin/themes.php
   - Setup WordPress
   - Activate MPA Boilerplate theme
