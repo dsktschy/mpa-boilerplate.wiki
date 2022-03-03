@@ -57,7 +57,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 - Edit new template
   ```bash
-  vi public/new.php
+  vi src/templates/new.ejs
   ```
   - Update link tag
     ```diff
