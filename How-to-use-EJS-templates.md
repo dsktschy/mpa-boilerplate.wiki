@@ -55,6 +55,20 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   cp src/assets/styles/index.css src/assets/styles/new.css
   cp src/assets/scripts/index.ts src/assets/scripts/new.ts
   ```
+- Edit new template
+  ```bash
+  vi public/new.php
+  ```
+  - Update link tag
+    ```diff
+    - <link href="<%= $_('assets/styles/index.css') %>" rel="stylesheet" />
+    + <link href="<%= $_('assets/styles/new.css') %>" rel="stylesheet" />
+    ```
+  - Update script tag
+    ```diff
+    - <script src="<%= $_('assets/scripts/index.js') %>"></script>
+    + <script src="<%= $_('assets/scripts/new.js') %>"></script>
+    ```
 - Edit webpack.config.js
   ```bash
   vi webpack.config.js
