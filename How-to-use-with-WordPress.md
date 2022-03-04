@@ -81,10 +81,11 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
             - wordpress_data:/var/www/html
         +   - ./dist:/var/www/html/wp-content/themes/mpa-boilerplate
         ```
-- _[Browser]_ Open http://127.0.0.1:8000/wp-admin/themes.php
-  - Setup WordPress
-  - Activate MPA Boilerplate theme
-    - "Appearance > Themes"
+- _[Browser]_ Setup WordPress and activate MPA Boilerplate theme
+  - If using Local
+    - Open https://sitename.dev
+  - If using Docker
+    - Open [http://127.0.0.1:8000/wp-admin/themes.php](http://127.0.0.1:8000/wp-admin/themes.php)
 
 ## 3. Develop
 - Move to project root
