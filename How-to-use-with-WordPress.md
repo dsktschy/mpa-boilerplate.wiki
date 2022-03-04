@@ -51,7 +51,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   npm run build
   ```
-- Construct WordPress
+- Construct and start WordPress
   - If using Local
     - _[Local]_ Set router mode to localhost
       - Select in "Preferences > ADVANCED > Router Mode" and click "Apply"
@@ -82,6 +82,10 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
             - wordpress_data:/var/www/html
         +   - ./dist:/var/www/html/wp-content/themes/mpa-boilerplate
         ```
+    - Start WordPress
+      ```bash
+      docker-compose up
+      ```
 - _[Browser]_ Setup WordPress and activate MPA Boilerplate theme
   - If using Local
     - Open http://127.0.0.1:10001/wp-admin/themes.php
