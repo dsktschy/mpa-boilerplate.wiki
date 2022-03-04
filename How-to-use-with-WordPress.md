@@ -55,6 +55,8 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     - _[Local]_ [Update domain suffix to keep browsersync speed](https://stackoverflow.com/questions/24807786/browsersync-extremely-slow/45331805#45331805)
       - Set "Preferences > NEW SITE DEFAULTS > Domain Suffix" to .dev
     - _[Local]_ Set up new site
+    - _[Local]_ Enable SSL
+      - Click "Overview > SSL > TRUST" in dashboard
     - Create symbolic link pointing to dist/
       ```bash
       ln -s dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
