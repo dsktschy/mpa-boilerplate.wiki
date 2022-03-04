@@ -86,7 +86,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       ```bash
       docker-compose up
       ```
-- _[Browser]_ Setup WordPress and activate MPA Boilerplate theme
+- _[Browser]_ Open WordPress and activate MPA Boilerplate theme
   - If using Local
     - Open http://127.0.0.1:10001/wp-admin/themes.php
       - Port number can be checked in Local dashboard
