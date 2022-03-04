@@ -28,7 +28,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       WEBPACK_BROWSER_SYNC_HOST=localhost
       WEBPACK_BROWSER_SYNC_PORT=3000
     - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    + WEBPACK_BROWSER_SYNC_PROXY=https://site-name.dev
+    + WEBPACK_BROWSER_SYNC_PROXY=https://sitename.dev
     ```
   - If using Docker
     ```diff
@@ -57,7 +57,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     - _[Local]_ Set up new site
     - Create symbolic link pointing to dist/
       ```bash
-      ln -s dist /path/to/Local\ Sites/site-name/app/public/wp-content/themes/mpa-boilerplate
+      ln -s dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
       ```
   - If using Docker
     - Create docker-compose.yml, and edit it
@@ -179,7 +179,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
 - Update path link
   - If using Local
     ```bash
-    ln -s dist /path/to/Local\ Sites/site-name/app/public/wp-content
+    ln -s dist /path/to/Local\ Sites/sitename/app/public/wp-content
     ```
   - If using Docker
     ```bash
