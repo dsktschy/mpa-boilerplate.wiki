@@ -72,7 +72,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
         +
         + services:
         +   db: [...]
-        +   wordpress:[...]
+        +   wordpress: [...]
         +
         + volumes: [...]
         ```
