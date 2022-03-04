@@ -180,7 +180,8 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 - Reproduce wp-content structure in public/
   ```bash
-  mkdir languages plugins themes upgrade uploads
+  mkdir public/languages public/plugins public/themes public/themes/mpa-boilerplate public/upgrade public/uploads
+  mv public/functions.php public/index.php public/screenshot.png public/style.css public/themes/mpa-boilerplate
   touch index.php
   ```
 - Update path link
