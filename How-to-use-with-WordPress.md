@@ -59,7 +59,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       - Click "Overview > SSL > TRUST" in dashboard
     - Create symbolic link pointing to dist/
       ```bash
-      ln -s dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
+      ln -s /path/to/mpa-boilerplate/dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
       ```
   - If using Docker
     - Create docker-compose.yml, and edit it
