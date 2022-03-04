@@ -28,8 +28,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       WEBPACK_BROWSER_SYNC_HOST=localhost
       WEBPACK_BROWSER_SYNC_PORT=3000
     - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    + WEBPACK_BROWSER_SYNC_PROXY=https://sitename.dev
+    + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:10001
     ```
+    - Port number can be checked in Local dashboard
   - If using Docker
     ```diff
     - WEBPACK_MANIFEST_PUBLIC_PATH=/
@@ -52,11 +53,9 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 - Construct WordPress
   - If using Local
-    - _[Local]_ [Update domain suffix to keep browsersync speed](https://stackoverflow.com/questions/24807786/browsersync-extremely-slow/45331805#45331805)
-      - Set "Preferences > NEW SITE DEFAULTS > Domain Suffix" to .dev
+    - _[Local]_ Set router mode to localhost
+      - Select in "Preferences > ADVANCED > Router Mode" and click "Apply"
     - _[Local]_ Set up new site
-    - _[Local]_ Enable SSL
-      - Click "Overview > SSL > TRUST" in dashboard
     - Create symbolic link pointing to dist/
       ```bash
       ln -s /path/to/mpa-boilerplate/dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
@@ -85,7 +84,8 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
         ```
 - _[Browser]_ Setup WordPress and activate MPA Boilerplate theme
   - If using Local
-    - Open https://sitename.dev/wp-admin/themes.php
+    - Open http://127.0.0.1:10001/wp-admin/themes.php
+      - Port number can be checked in Local dashboard
   - If using Docker
     - Open http://127.0.0.1:8000/wp-admin/themes.php
 
