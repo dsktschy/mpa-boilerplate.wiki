@@ -13,6 +13,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   cd /path/to/mpa-boilerplate/
   ```
+- If using Local, create self-signed certificate, and import it to browser
 - Duplicate .env-sample, rename it to .env, and edit it
   ```bash
   cp .env-sample .env
@@ -28,9 +29,12 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       WEBPACK_BROWSER_SYNC_HOST=localhost
       WEBPACK_BROWSER_SYNC_PORT=3000
     - # WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:8000
-    + WEBPACK_BROWSER_SYNC_PROXY=http://127.0.0.1:10001
+    - # WEBPACK_BROWSER_SYNC_HTTPS_CERT=/path/to/self-signed.crt
+    - # WEBPACK_BROWSER_SYNC_HTTPS_KEY=/path/to/self-signed.key
+    + WEBPACK_BROWSER_SYNC_PROXY=https://sitename.dev
+    + WEBPACK_BROWSER_SYNC_HTTPS_CERT=/path/to/self-signed.crt
+    + WEBPACK_BROWSER_SYNC_HTTPS_KEY=/path/to/self-signed.key
     ```
-    - Port number can be checked in Local dashboard
   - If using Docker
     ```diff
     - WEBPACK_MANIFEST_PUBLIC_PATH=/
@@ -53,9 +57,11 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```
 - Construct and start WordPress
   - If using Local
-    - _[Local]_ Set router mode to localhost
-      - Select in "Preferences > ADVANCED > Router Mode" and click "Apply"
+    - _[Local]_ Update domain suffix [to avoid slow response](https://community.localwp.com/t/local-by-flywheel-mac-very-slow/6135)
+      - Set "Preferences > NEW SITE DEFAULTS > Domain Suffix" to .dev
     - _[Local]_ Set up new site
+    - _[Local]_ Enable SSL
+      - Click "TRUST" in dashboard
     - Create symbolic link pointing to dist/
       ```bash
       ln -s /path/to/mpa-boilerplate/dist /path/to/Local\ Sites/sitename/app/public/wp-content/themes/mpa-boilerplate
@@ -88,8 +94,7 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
       ```
 - _[Browser]_ Open WordPress and activate MPA Boilerplate theme
   - If using Local
-    - Open http://127.0.0.1:10001/wp-admin/themes.php
-      - Port number can be checked in Local dashboard
+    - Open https://sitename.dev/wp-admin/themes.php
   - If using Docker
     - Open http://127.0.0.1:8000/wp-admin/themes.php
 
