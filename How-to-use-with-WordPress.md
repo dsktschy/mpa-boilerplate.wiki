@@ -114,7 +114,11 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   npm run dev
   ```
-- _[Browser]_ Open [http://localhost:3000](http://localhost:3000)
+- _[Browser]_ Open site
+  - If using Local
+    - Open https://localhost:3000
+  - If using Docker
+    - Open http://localhost:3000
 - Edit in src/ and public/
 
 ## 4. Output production files
