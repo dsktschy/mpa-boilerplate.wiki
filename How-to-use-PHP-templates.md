@@ -50,6 +50,10 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
   ```bash
   cd /path/to/mpa-boilerplate/
   ```
+- Start development server
+  ```bash
+  npm run dev
+  ```
 - Start web server to run PHP
   - If using [Built-in web server](https://www.php.net/manual/features.commandline.webserver.php)
     ```bash
@@ -59,10 +63,6 @@ If using Windows, consider using [WSL2](https://docs.microsoft.com/en-us/windows
     ```bash
     docker-compose up
     ```
-- Start development server
-  ```bash
-  npm run dev
-  ```
 - _[Browser]_ Open [http://localhost:3000](http://localhost:3000)
 - Edit in src/ and public/
 
